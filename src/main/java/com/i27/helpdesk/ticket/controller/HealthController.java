@@ -1,4 +1,4 @@
-package com.i27.helpdesk.auth.controller;
+package com.i27.helpdesk.ticket.controller;
 
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -18,7 +18,7 @@ public class HealthController {
 
     @GetMapping("/readyz")
     public ResponseEntity<?> ready() {
-        // later we can add DB check here
+        // later we can add DB checks here
         return ResponseEntity.ok(
             Map.of("status", "READY")
         );

@@ -1,5 +1,5 @@
 server:
-  port: 8081
+  port: 8082
 
 spring:
   datasource:
@@ -7,6 +7,9 @@ spring:
     username: appdb
     password: Gcp@2024
 
+notification:
+  service:
+    url: http://localhost:8084/notifications/event
+    
 jwt:
   secret: i27academy-secret-key-which-is-32chars
-  expiryMillis: 3600000
