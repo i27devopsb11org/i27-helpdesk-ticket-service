@@ -1,0 +1,11 @@
+# Test-only config: shadows src/main/resources/application.yml so tests
+# don't need SERVER_PORT / DB_* / NOTIFICATION_SERVICE_URL / JWT_SECRET env vars.
+server:
+  port: 0
+
+notification:
+  service:
+    url: http://localhost:0/notifications/event
+
+jwt:
+  secret: test-secret-key-which-is-at-least-32-chars
